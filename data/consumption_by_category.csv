@@ -1,0 +1,46 @@
+year,category,consumption_gwh,customers,source_file,pdf_page_consumption,pdf_page_customers
+2017,Residential,12795,593890,DEWA Annual Statistics 2017,17,16
+2017,Commercial,20818,192597,DEWA Annual Statistics 2017,17,16
+2017,Industrial,2914,2862,DEWA Annual Statistics 2017,17,16
+2017,Others,3626,7415,DEWA Annual Statistics 2017,17,16
+2017,Power station and desalination auxiliary,3624,,DEWA Annual Statistics 2017,17,
+2018,Residential,13023,634457,DEWA Statistics Booklet 2018,9,9
+2018,Commercial,21333,199294,DEWA Statistics Booklet 2018,9,9
+2018,Industrial,2871,2972,DEWA Statistics Booklet 2018,9,9
+2018,Others,3652,8197,DEWA Statistics Booklet 2018,9,9
+2018,Power station and desalination auxiliary,3691,,DEWA Statistics Booklet 2018,9,
+2019,Residential,13144,699152,DEWA Statistics Booklet 2019,9,9
+2019,Commercial,22223,204646,DEWA Statistics Booklet 2019,9,9
+2019,Industrial,2548,3020,DEWA Statistics Booklet 2019,9,9
+2019,Others,3702,8805,DEWA Statistics Booklet 2019,9,9
+2019,Power station and desalination auxiliary,3763,,DEWA Statistics Booklet 2019,9,
+2020,Residential,13992,767978,DEWA Annual Statistics 2020,9,8
+2020,Commercial,21160,208967,DEWA Annual Statistics 2020,9,8
+2020,Industrial,2239,2996,DEWA Annual Statistics 2020,9,8
+2020,Others,3304,10317,DEWA Annual Statistics 2020,9,8
+2020,Power station and desalination auxiliary,3717,,DEWA Annual Statistics 2020,9,
+2021,Residential,14853,831565,DEWA Annual Statistics 2021,13,12
+2021,Commercial,24205,213892,DEWA Annual Statistics 2021,13,12
+2021,Industrial,2387,3035,DEWA Annual Statistics 2021,13,12
+2021,Others,3548,12984,DEWA Annual Statistics 2021,13,12
+2021,Power station and desalination auxiliary,3840,,DEWA Annual Statistics 2021,13,
+2022,Residential,15695,869552,DEWA Annual Statistics 2022,13,12
+2022,Commercial,25684,226667,DEWA Annual Statistics 2022,13,12
+2022,Industrial,2342,3150,DEWA Annual Statistics 2022,13,12
+2022,Others,4174,17206,DEWA Annual Statistics 2022,13,12
+2022,Power station and desalination auxiliary,4193,,DEWA Annual Statistics 2022,13,
+2023,Residential,16724,913806,DEWA Annual Statistics Booklet 2023,11,10
+2023,Commercial,27368,234166,DEWA Annual Statistics Booklet 2023,11,10
+2023,Industrial,2489,3220,DEWA Annual Statistics Booklet 2023,11,10
+2023,Others,4588,22439,DEWA Annual Statistics Booklet 2023,11,10
+2023,Power station and desalination auxiliary,4318,,DEWA Annual Statistics Booklet 2023,11,
+2024,Residential,17912,955490,DEWA Annual Statistics Booklet 2024,8,7
+2024,Commercial,28849,240395,DEWA Annual Statistics Booklet 2024,8,7
+2024,Industrial,2603,3226,DEWA Annual Statistics Booklet 2024,8,7
+2024,Others,4663,26528,DEWA Annual Statistics Booklet 2024,8,7
+2024,Power station and desalination auxiliary,4478,,DEWA Annual Statistics Booklet 2024,8,
+2025,Residential,19252,1003334,DEWA Annual Statistics Booklet 2025,8,7
+2025,Commercial,30050,244973,DEWA Annual Statistics Booklet 2025,8,7
+2025,Industrial,2819,3221,DEWA Annual Statistics Booklet 2025,8,7
+2025,Others,4629,29839,DEWA Annual Statistics Booklet 2025,8,7
+2025,Power station and desalination auxiliary,4703,,DEWA Annual Statistics Booklet 2025,8,
